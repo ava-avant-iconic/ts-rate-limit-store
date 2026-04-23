@@ -1,0 +1,42 @@
+{
+  "name": "ts-rate-limit-store",
+  "version": "1.0.0",
+  "description": "Pluggable rate limit state store for TypeScript — swap backends (memory, Redis, SQLite) without changing rate-limiting logic",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage"
+  },
+  "keywords": [
+    "rate-limit",
+    "throttle",
+    "store",
+    "redis",
+    "sqlite",
+    "memory",
+    "typescript",
+    "sliding-window",
+    "token-bucket",
+    "fixed-window"
+  ],
+  "author": "AVA-ICONIC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ava-avant-iconic/ts-rate-limit-store"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
